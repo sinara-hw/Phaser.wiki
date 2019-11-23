@@ -1,6 +1,7 @@
 Initial spec for Phaser
 
-- 2 channels of 1GSPs 14-bit parallel DAC (probably the same DAC as Shuttler)
+- 4 channels of 1GSPs 14-bit parallel DAC 
+- dual IQ mixer + 4GHz VCO + PLL
 - Same DAC AFE as Urukul
 - 2 channels of 5MSPS ADC, using a 2-channel version of Sampler/BaseMod
 - Artix FPGA, probably same as Kasli 
