@@ -8,3 +8,8 @@ Initial spec for Phaser
 - Clocking same as Urukul, but add a PLL to generate the DAC sample clock
 - 2 EEM connectors
 
+top view
+![](https://github.com/sinara-hw/Phaser/blob/master/DOC/Phaser-top.png)
+
+bot view
+![](https://github.com/sinara-hw/Phaser/blob/master/DOC/Phaser-bot.png)
