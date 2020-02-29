@@ -9,7 +9,7 @@ Initial spec for Phaser
 - 2 EEM connectors
 
 top view
-![](https://github.com/sinara-hw/Phaser/blob/master/DOC/Phaser-top.png)
+![](https://user-images.githubusercontent.com/4325054/75609757-83aad400-5b0b-11ea-8fe7-7b3fab54664c.jpg)
 
 bot view
 ![](https://github.com/sinara-hw/Phaser/blob/master/DOC/Phaser-bot.png)
