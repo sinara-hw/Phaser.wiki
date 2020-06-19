@@ -1,3 +1,11 @@
+# Phaser
+
+Quad channel 1GS/s RF generator card with dual IQ upconverter and dual 5MS/s ADC and FPGA in EEM form factor
+
+Design files (schematics, PCB layouts, BOMs) can be found at [Phaser/releases](https://github.com/sinara-hw/Phaser/releases).
+
+##  Overview
+
 Initial spec for Phaser
 
 - 4 channels of 1GSPs 14-bit parallel DAC 
