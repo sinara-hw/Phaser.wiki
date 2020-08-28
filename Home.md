@@ -6,18 +6,24 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Phaser/releases](h
 
 ##  Overview
 
-Initial spec for Phaser
-
-- 4 channels of 1GSPs 14-bit parallel DAC 
+- 4 channels of 1GSPs 16-bit parallel DAC
 - dual IQ mixer + 4GHz VCO + PLL
-- Same DAC AFE as Urukul
+- 31.5 dB range digital step attenuator (like Urukul)
 - 2 channels of 5MSPS ADC, using a 2-channel version of Sampler/BaseMod
 - Artix FPGA, probably same as Kasli 
-- Clocking same as Urukul, but add a PLL to generate the DAC sample clock
+- Clocking same as Urukul
 - 2 EEM connectors
 
-top view
-![](https://user-images.githubusercontent.com/4325054/75609757-83aad400-5b0b-11ea-8fe7-7b3fab54664c.jpg)
+## Gateware
 
-bot view
-![](https://github.com/sinara-hw/Phaser/blob/master/DOC/Phaser-bot.png)
+* 5 tone 25 MS/s IQ DDS per channel in coredevice gateware
+* 20x interpolation from 25 MS/s 2 channel IQ sample stream over 1.5 Gb/s EEM link
+* digital upconversion in gateware on Phaser
+* deterministic latency
+* interfaces to all spi buses and peripherals
+
+https://github.com/quartiq/phaser
+
+## Photo
+
+![](https://user-images.githubusercontent.com/4325054/75609757-83aad400-5b0b-11ea-8fe7-7b3fab54664c.jpg)
