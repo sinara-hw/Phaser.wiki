@@ -2,7 +2,9 @@
 
 Quad channel 1.25 GS/s RF generator card with dual IQ upconverter and dual 5 MS/s ADC and FPGA in EEM form factor
 
-Design files (schematics, PCB layouts, BOMs) can be found at [Phaser/releases](https://github.com/sinara-hw/Phaser/releases).
+Design files (schematics, PCB layouts, BOMs) can be found at [Phaser/releases](https://github.com/sinara-hw/Phaser/releases). 
+* layout variant __Phaser_Baseband__ has no dual IQ mixer
+* layout variant __Phaser_Upconverter__ is populated with the dual IQ mixer. 
 
 ##  Overview
 
