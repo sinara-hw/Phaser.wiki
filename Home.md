@@ -26,6 +26,11 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Phaser/releases](h
 
 https://github.com/quartiq/phaser
 
+See also the following resources from Norman Krackow who wrote the Phaser firmware during this thesis work at TU Berlin in 2020. 
+* [thesis](https://m-labs.hk/thesis_nkrackow.pdf)
+* [talk 4/2021](https://www.youtube.com/watch?v=TV8So8vI2Pk)
+* [talk 5/2021](https://drive.google.com/file/d/1KMLXQ11cuyzN09dHehMQABn9zQBVsPlx/view?usp=sharing)
+
 ## Photo
 
 ![](https://user-images.githubusercontent.com/4325054/75609757-83aad400-5b0b-11ea-8fe7-7b3fab54664c.jpg)
