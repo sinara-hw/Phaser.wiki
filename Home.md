@@ -28,10 +28,8 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Phaser/releases](h
 
 https://github.com/quartiq/phaser
 
-See also the following resources from Norman Krackow who wrote the Phaser firmware during this thesis work at TU Berlin in 2020. 
-* [thesis](https://m-labs.hk/thesis_nkrackow.pdf)
-* [talk 4/2021](https://www.youtube.com/watch?v=TV8So8vI2Pk)
-* [talk 5/2021](https://drive.google.com/file/d/1KMLXQ11cuyzN09dHehMQABn9zQBVsPlx/view?usp=sharing)
+Norman Krackow's STFT master [thesis](https://m-labs.hk/thesis_nkrackow.pdf) and the [two](https://www.youtube.com/watch?v=TV8So8vI2Pk)
+[talks](https://drive.google.com/file/d/1KMLXQ11cuyzN09dHehMQABn9zQBVsPlx/view?usp=sharing) also contain a useful introduction to Phaser.
 
 ## Photo
 
