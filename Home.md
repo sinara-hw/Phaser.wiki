@@ -9,8 +9,8 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Phaser/releases](h
 ##  Overview
 
 - 4 channel 625 MS/s from FPGA
-- 4 channels of 1.25 GS/s 16-bit parallel DAC
-- dual IQ mixer + 0.3 GHz to 4.8 GHz VCO + PLL
+- 4 channels of 1.25 GS/s 16-bit parallel DAC ([DAC34H84](https://www.ti.com/product/DAC34H84))
+- dual IQ mixer + 0.3 GHz to 4.8 GHz VCO + PLL ([TRF372017](https://www.ti.com/product/TRF372017))
 - 31.5 dB range digital step attenuator (like Urukul)
 - 2 channels of 5 MS/s ADC, using a 2-channel version of Sampler/BaseMod
 - Artix xc7a100t/15t FPGA
