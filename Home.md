@@ -36,4 +36,5 @@ Norman Krackow's STFT master [thesis](https://m-labs.hk/thesis_nkrackow.pdf) and
 ![](https://user-images.githubusercontent.com/4325054/75609757-83aad400-5b0b-11ea-8fe7-7b3fab54664c.jpg)
 
 ## Operational Notes
-* v1.0 and v1.1 require forced air cooling ([link](https://github.com/sinara-hw/Phaser/issues/101#issuecomment-682044877)) 
+* v1.0 and v1.1 require forced air cooling ([link](https://github.com/sinara-hw/Phaser/issues/101#issuecomment-682044877)).
+* For the upconverter variant, IQ modulation that involves a DC component is not supported ([link](https://github.com/sinara-hw/Phaser/issues/148)). 
